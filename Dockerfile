@@ -1,2 +1,2 @@
 FROM nginx
-COPY *.html /var/www/html
+COPY . usr/share/nginx/html
